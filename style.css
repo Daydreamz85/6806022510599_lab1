@@ -16,9 +16,13 @@ main {
 
 /* CP4 รอบที่สอง: ลองเปลี่ยนสีของหัวข้อ เช่น #c2410c */
 h1 {
-  color: #189ef7;
+  color: #0e91e9;
 }
 
 li {
   padding: 4px 0;
+}
+
+h2 {
+  color: #ee0aa2;
 }
